@@ -177,6 +177,13 @@ object VisionTargetPositions {
             CY - sin(6*HD) * RADIUS - cos(6*HD) * SHIFT, Rotation2d(6* HD)).flip(),
     )
 
+    val stationPositions = mutableListOf(
+        // Left then right
+        Pose2d(0.0, 0.0, Rotation2d(0.0)),
+        Pose2d(0.0, 0.0, Rotation2d(0.0))
+
+    )
+
     /** Flips this [Pose2d] to the opposite side of a rotated field. */
     fun Pose2d.flip() = Pose2d(translation.flip(), rotation.flip())
 
