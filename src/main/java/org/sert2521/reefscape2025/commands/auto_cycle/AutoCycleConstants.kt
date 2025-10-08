@@ -11,39 +11,78 @@ class AutoCycleTarget(
 ) {}
 
 val targetArray: Array<AutoCycleTarget> = arrayOf(
+    // Reef
+        // Right
     AutoCycleTarget(
         "ReefR1",
-        Pose2d(VisionTargetPositions.reefPositionsRight[0]),
+        VisionTargetPositions.reefPositionsRight[0],
         0.0,
         1
     ),
     AutoCycleTarget(
         "ReefR2",
-        Pose2d(VisionTargetPositions.reefPositionsRight[0]),
+        VisionTargetPositions.reefPositionsRight[0],
         0.0,
         1
     ),
     AutoCycleTarget(
         "ReefR3",
-        Pose2d(VisionTargetPositions.reefPositionsRight[0]),
+        VisionTargetPositions.reefPositionsRight[0],
         0.0,
         1
     ),
     AutoCycleTarget(
         "ReefR4",
-        Pose2d(VisionTargetPositions.reefPositionsRight[0]),
+        VisionTargetPositions.reefPositionsRight[0],
         0.0,
         1
     ),
     AutoCycleTarget(
         "ReefR5",
-        Pose2d(VisionTargetPositions.reefPositionsRight[0]),
+        VisionTargetPositions.reefPositionsRight[0],
         0.0,
         1
     ),
     AutoCycleTarget(
         "ReefR6",
-        Pose2d(VisionTargetPositions.reefPositionsRight[0]),
+        VisionTargetPositions.reefPositionsRight[0],
+        0.0,
+        1
+    ),
+        // Left
+    AutoCycleTarget(
+        "ReefL1",
+        VisionTargetPositions.reefPositionsLeft[0],
+        0.0,
+        1
+    ),
+    AutoCycleTarget(
+        "ReefL2",
+        VisionTargetPositions.reefPositionsLeft[0],
+        0.0,
+        1
+    ),
+    AutoCycleTarget(
+        "ReefL3",
+        VisionTargetPositions.reefPositionsLeft[0],
+        0.0,
+        1
+    ),
+    AutoCycleTarget(
+        "ReefL4",
+        VisionTargetPositions.reefPositionsLeft[0],
+        0.0,
+        1
+    ),
+    AutoCycleTarget(
+        "ReefL5",
+        VisionTargetPositions.reefPositionsLeft[0],
+        0.0,
+        1
+    ),
+    AutoCycleTarget(
+        "ReefL6",
+        VisionTargetPositions.reefPositionsLeft[0],
         0.0,
         1
     ),
